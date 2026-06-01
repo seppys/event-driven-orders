@@ -5,7 +5,7 @@ import java.util.List;
 public interface InventoryService {
     void reserve(ReserveStockCommand command);
     void confirm(Long orderId);
-    void complete(Long orderId);
+    void markAsFailed(Long orderId);
 
     record ReserveStockCommand(Long orderId, List<Line> items) {
 
