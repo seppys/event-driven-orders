@@ -2,7 +2,7 @@ package com.example.inventory_service.domain.port.in;
 
 import java.util.List;
 
-public interface InventoryService {
+public interface ReservationService {
     void reserve(ReserveStockCommand command);
     void confirm(Long orderId);
     void markAsFailed(Long orderId);

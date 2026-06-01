@@ -1,11 +1,13 @@
 package com.example.inventory_service.domain.model;
 
+import java.math.BigDecimal;
+
 public class ReservationItem {
     private Long productId;
-    private Long quantity;
-    private float unitPrice;
+    private Integer quantity;
+    private BigDecimal unitPrice;
 
-    public ReservationItem(Long productId, Long quantity, float unitPrice) {
+    public ReservationItem(Long productId, Integer quantity, BigDecimal unitPrice) {
         this.productId = productId;
         this.quantity = quantity;
         this.unitPrice = unitPrice;
@@ -15,11 +17,11 @@ public class ReservationItem {
         return productId;
     }
 
-    public Long getQuantity() {
+    public Integer getQuantity() {
         return quantity;
     }
 
-    public float getUnitPrice() {
+    public BigDecimal getUnitPrice() {
         return unitPrice;
     }
 }

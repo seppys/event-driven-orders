@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.Optional;
 
 public interface ReservationRepository {
-    void save(Reservation reservation);
+    Reservation save(Reservation reservation);
     Optional<Reservation> findById(Long id);
+    Optional<Reservation> findByOrderId(Long orderId);
 }
